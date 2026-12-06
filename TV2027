@@ -158,16 +158,16 @@ http://177.234.218.66:8083/play/a0iz
 #EXTINF:-1 tvg-logo="https://i.ibb.co/fdGztyYy/016.png" group-title="→ DEPORTES HD ←",CLARO SPORTS 2
 http://148.227.219.186:3000/play/a030
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y7Rv2n1H/001.png" group-title="→ DEPORTES HD ←",DSPORTS +
+#EXTINF:-1 tvg-logo="https://i.ibb.co/k6xXFQQN/001.png" group-title="→ DEPORTES HD ←",DSPORTS +
 http://38.210.105.10:8000/play/a0j5
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/7xpSf73p/018.png" group-title="→ DEPORTES HD ←",DSPORTS
+#EXTINF:-1 tvg-logo="https://i.ibb.co/p6DWGQND/018.png" group-title="→ DEPORTES HD ←",DSPORTS
 http://190.7.19.197:9000/play/a09i
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/7xpSf73p/018.png" group-title="→ DEPORTES HD ←",DSPORTS EC
+#EXTINF:-1 tvg-logo="https://i.ibb.co/p6DWGQND/018.png" group-title="→ DEPORTES HD ←",DSPORTS EC
 http://200.24.131.229:18080/play/a0bh
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/PZ7rZVsk/017.png" group-title="→ DEPORTES HD ←",DSPORTS 2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pjmFKqFg/017.png" group-title="→ DEPORTES HD ←",DSPORTS 2
 http://190.7.19.197:9000/play/a09h
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ymSWkMSD/019.png" group-title="→ DEPORTES HD ←",ECDF
