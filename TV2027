@@ -270,3 +270,29 @@ http://38.210.105.10:8000/play/a03q
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/jkjsgvx0/013.png" group-title="→ DOCUMENTAL HD ←",UNIVERSAL CRIME
 http://38.210.105.10:8000/play/a0hp
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bM2VKvDb/001.png" group-title="→ ENTRETENIMIENTO HD ←",ATRES
+http://177.234.218.66:8083/play/a0lv
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/zWMTf042/002.png" group-title="→ ENTRETENIMIENTO HD ←",COMEDY CENTRAL
+http://38.210.105.10:8000/play/a035
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/My8jwHQb/003.png" group-title="→ ENTRETENIMIENTO HD ←",DISTRITO COMEDIA
+http://177.234.218.66:8084/play/a07q
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mrcSKPPF/004.png" group-title="→ ENTRETENIMIENTO HD ←",E!
+http://38.210.105.10:8000/play/a0he
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rRnvcKJM/005.png" group-title="→ ENTRETENIMIENTO HD ←",GALAVISION
+http://45.5.117.57:8900/play/a0i5
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rRnvcKJM/005.png" group-title="→ ENTRETENIMIENTO HD ←",GALAVISION
+http://185.152.66.132:8080/Galavision/index.m3u8
