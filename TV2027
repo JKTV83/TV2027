@@ -223,3 +223,50 @@ http://204.199.242.203:58000/play/a079
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/zTWPZkKF/020.png" group-title="→ DEPORTES HD ←",ZAPPING SPORTS
 http://205.235.6.29:8000/play/a11j
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xKpYbTRg/001.png" group-title="→ DOCUMENTAL HD ←",ANIMAL PLANET
+http://38.210.105.10:8000/play/a031
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/206x5XrD/002.png" group-title="→ DOCUMENTAL HD ←",DISCOVERY CHANNEL
+http://38.210.105.10:8000/play/a032
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gZppNg3S/003.png" group-title="→ DOCUMENTAL HD ←",DISCOVERY ID
+http://38.210.105.10:8000/play/a03a
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bgBCs3Bv/004.png" group-title="→ DOCUMENTAL HD ←",DISCOVERY SCIENCE
+http://177.234.218.66:8084/play/a09k
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/zWH3h2CL/005.png" group-title="→ DOCUMENTAL HD ←",DISCOVERY THEATER
+http://38.210.105.10:8000/play/a0fl
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Jw4XZgjy/006.png" group-title="→ DOCUMENTAL HD ←",DISCOVERY TURBO
+http://38.210.105.10:8000/play/a07z
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/v6MW3FKL/007.png" group-title="→ DOCUMENTAL HD ←",DISCOVERY WORLD
+http://38.210.105.10:8000/play/a0ev
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/TDTTsdG6/008.png" group-title="→ DOCUMENTAL HD ←",HISTORY CHANNEL
+http://38.210.105.10:8000/play/a033
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/MxFPJMwT/009.png" group-title="→ DOCUMENTAL HD ←",HISTORY 2
+http://38.210.105.10:8000/play/a0dt
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ym6pcqn1/010.png" group-title="→ DOCUMENTAL HD ←",LOVE NATURE
+http://177.234.218.66:8083/play/a0lt
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tT9B3LnV/011.png" group-title="→ DOCUMENTAL HD ←",NAT GEO
+http://38.210.105.10:8000/play/a037
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xSpBy0Zs/012.png" group-title="→ DOCUMENTAL HD ←",TLC
+http://38.210.105.10:8000/play/a03q
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jkjsgvx0/013.png" group-title="→ DOCUMENTAL HD ←",UNIVERSAL CRIME
+http://38.210.105.10:8000/play/a0hp
