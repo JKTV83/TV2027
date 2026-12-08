@@ -42,6 +42,9 @@ http://38.210.105.10:8000/play/a07h
 #EXTINF:-1 tvg-logo="https://i.ibb.co/1YjTd4mR/014.png" group-title="→ CINE & SERIES HD ←",DE PELICULA
 http://38.210.105.10:8000/play/a0c7
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/WW15p69w/048.png" group-title="→ CINE & SERIES HD ←",ENTERTAINMENT PLAY CLASSIC
+https://video02.logicahost.com.br/classic/classic/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/S4k9bdDX/015.png" group-title="→ CINE & SERIES HD ←",EUROPA EUROPA
 http://38.210.105.10:8000/play/a0gh
 
@@ -282,6 +285,9 @@ http://38.210.105.10:8000/play/a0hp
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bM2VKvDb/001.png" group-title="→ ENTRETENIMIENTO HD ←",ATRES
 http://177.234.218.66:8083/play/a0lv
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JjTRqnB5/013.png" group-title="→ ENTRETENIMIENTO HD ←",CANAL 69 TV
+https://183.giatvcdn.com/ssh101/ssh101/canal69tv/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/zWMTf042/002.png" group-title="→ ENTRETENIMIENTO HD ←",COMEDY CENTRAL
 http://38.210.105.10:8000/play/a035
 
@@ -291,8 +297,53 @@ http://177.234.218.66:8084/play/a07q
 #EXTINF:-1 tvg-logo="https://i.ibb.co/mrcSKPPF/004.png" group-title="→ ENTRETENIMIENTO HD ←",E!
 http://38.210.105.10:8000/play/a0he
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pjtdxb77/014.png" group-title="→ ENTRETENIMIENTO HD ←",ESTRELLA TV
+https://estrellatv-oando.amagi.tv/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRnvcKJM/005.png" group-title="→ ENTRETENIMIENTO HD ←",GALAVISION
 http://45.5.117.57:8900/play/a0i5
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRnvcKJM/005.png" group-title="→ ENTRETENIMIENTO HD ←",GALAVISION
 http://185.152.66.132:8080/Galavision/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/dwpHHxVx/015.png" group-title="→ ENTRETENIMIENTO HD ←",LATINOS TV NY
+https://5790d294af2dc.streamlock.net/latinostv/latinostv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/G3FhP2VR/016.png" group-title="→ ENTRETENIMIENTO HD ←",MI TV USA
+https://mitv.getstreamhosting.com:1936/live/live/chunklist_w1960584216.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39mqm0F3/017.png" group-title="→ ENTRETENIMIENTO HD ←",TELECLASICA
+https://183.giatvcdn.com/ssh101/ssh101/teleclasik/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/prWF7SB8/008.png" group-title="→ ENTRETENIMIENTO HD ←",TELEMUNDO 51 MIAMI
+http://168.228.44.241:9997/play/a07c
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/PvRync8m/006.png" group-title="→ ENTRETENIMIENTO HD ←",TELEMUNDO INTERNACIONAL
+http://38.210.105.10:8000/play/a0j9
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jPgYnZDL/007.png" group-title="→ ENTRETENIMIENTO HD ←",TELEMUNDO PUERTO RICO
+http://38.95.86.139:61400/play/a07a
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jPgYnZDL/007.png" group-title="→ ENTRETENIMIENTO HD ←",TELEMUNDO PUERTO RICO
+https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master_1080.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/67PpNbt9/018.png" group-title="→ ENTRETENIMIENTO HD ←",TIGUERITOS TV
+https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/QFxv9VYQ/019.png" group-title="→ ENTRETENIMIENTO HD ←",TITV PLUS
+https://183.giatvcdn.com/ssh101/ssh101/tuimagenplus1/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Z11v1pY8/012.png" group-title="→ ENTRETENIMIENTO HD ←",TVE
+http://45.80.197.54:8000/play/a00g
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/N2hHsjNP/010.png" group-title="→ ENTRETENIMIENTO HD ←",UNICABLE
+http://45.186.106.194:9999/play/a06p
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/fzkRN9hk/011.png" group-title="→ ENTRETENIMIENTO HD ←",UNIMAS
+http://168.228.44.241:9997/play/a09e
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y7YTby0c/009.png" group-title="→ ENTRETENIMIENTO HD ←",UNIVISION
+http://177.234.218.66:8084/play/a07g
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HfHNr8Sb/020.png" group-title="→ ENTRETENIMIENTO HD ←",WISE TV USA
+https://edge.enhdtv.com/8150/index.m3u8
