@@ -406,3 +406,20 @@ http://38.210.105.10:8000/play/a0bg
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ymNQmdQP/013.png" group-title="→ JUVENIL HD ←",ZTV2
 http://45.239.31.254:8000/play/a00y
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/211XzQRt/001.png" group-title="→ MUSICA HD ←",BANDAMAX
+http://177.234.218.66:8084/play/a07y
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/kgBvFDbN/002.png" group-title="→ MUSICA HD ←",HTV
+http://38.210.105.10:8000/play/a0br
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9kVZD6KM/003.png" group-title="→ MUSICA HD ←",MTV
+http://38.210.105.10:8000/play/a03c
