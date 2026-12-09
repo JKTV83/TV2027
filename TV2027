@@ -347,3 +347,56 @@ http://177.234.218.66:8084/play/a07g
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HfHNr8Sb/020.png" group-title="→ ENTRETENIMIENTO HD ←",WISE TV USA
 https://edge.enhdtv.com/8150/index.m3u8
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BVC9j2QD/014.png" group-title="→ JUVENIL HD ←",ANIMA KIDS
+https://live-evg8.tv360.bitel.com.pe/bitel/animakids/playlist.m3u8?manifestfilter=video_bitrate:1-10000000&uid=6697131
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nNR7vn6x/001.png" group-title="→ JUVENIL HD ←",ANIMASH
+http://38.210.105.10:8000/play/a07p
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pjbCKBJj/002.png" group-title="→ JUVENIL HD ←",BITME
+http://177.234.218.66:8084/play/a07f
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/vCK7WBtj/003.png" group-title="→ JUVENIL HD ←",CARTOON NETWORK
+http://38.210.105.10:8000/play/a0h9
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yBfyt73z/004.png" group-title="→ JUVENIL HD ←",DISCOVERY KIDS
+http://38.210.105.10:8000/play/a0jq
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7d5tpz5n/005.png" group-title="→ JUVENIL HD ←",DISNEY CHANNEL
+http://38.210.105.10:8000/play/a0g4
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9kMZFLYf/006.png" group-title="→ JUVENIL HD ←",DISNEY JR
+http://38.210.105.10:8000/play/a0gk
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rRzqcDxX/007.png" group-title="→ JUVENIL HD ←",DREAMWORKS
+http://177.234.218.66:8084/play/a08g
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/s9YLkmJ7/015.png" group-title="→ JUVENIL HD ←",ETC
+http://157.100.9.51:8000/play/a24f
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/DDMFTYyn/011.png" group-title="→ JUVENIL HD ←",FMH KIDS
+http://38.210.105.10:8000/play/a0ja
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gLRrDB3X/008.png" group-title="→ JUVENIL HD ←",NICKELODEON
+http://38.210.105.10:8000/play/a0fr
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7xDVG8kh/009.png" group-title="→ JUVENIL HD ←",NICK JR
+http://38.210.105.10:8000/play/a0h3
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4RKhBTSy/010.png" group-title="→ JUVENIL HD ←",TOONCAST
+http://38.210.105.10:8000/play/a083
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/TqhnXK9h/012.png" group-title="→ JUVENIL HD ←",ZTV
+http://38.210.105.10:8000/play/a0bg
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ymNQmdQP/013.png" group-title="→ JUVENIL HD ←",ZTV2
+http://45.239.31.254:8000/play/a00y
