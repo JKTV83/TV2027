@@ -386,11 +386,17 @@ http://157.100.9.51:8000/play/a24f
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DDMFTYyn/011.png" group-title="→ JUVENIL HD ←",FMH KIDS
 http://38.210.105.10:8000/play/a0ja
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZRgms3w7/016.png" group-title="→ JUVENIL HD ←",FOX KIDS
+https://183.giatvcdn.com/ssh101/ssh101/foxkids2/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/gLRrDB3X/008.png" group-title="→ JUVENIL HD ←",NICKELODEON
 http://38.210.105.10:8000/play/a0fr
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/7xDVG8kh/009.png" group-title="→ JUVENIL HD ←",NICK JR
 http://38.210.105.10:8000/play/a0h3
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ynYN5B8C/017.png" group-title="→ JUVENIL HD ←",RETRO MAGICO
+https://183.giatvcdn.com/ssh101/ssh101/retromagicocnl/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4RKhBTSy/010.png" group-title="→ JUVENIL HD ←",TOONCAST
 http://38.210.105.10:8000/play/a083
