@@ -108,7 +108,7 @@ http://38.210.105.10:8000/play/a0hi
 #EXTINF:-1 tvg-logo="https://i.ibb.co/m56fnq60/031.png" group-title="→ CINE & SERIES HD ←",STAR CHANNEL
 http://38.210.105.10:8000/play/a02p
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/JhjmBbN/035.png" group-title="→ CINE & SERIES HD ←",STUDIO UNIVERSAL
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZRRChRz8/035.png" group-title="→ CINE & SERIES HD ←",STUDIO UNIVERSAL
 http://38.210.105.10:8000/play/a07i
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/yFR1BVHR/036.png" group-title="→ CINE & SERIES HD ←",TCM
@@ -123,7 +123,7 @@ http://38.210.105.10:8000/play/a0f3
 #EXTINF:-1 tvg-logo="https://i.ibb.co/9kgTqFwN/039.png" group-title="→ CINE & SERIES HD ←",TNT SERIES
 http://38.210.105.10:8000/play/a0es
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2XZGmtX/040.png" group-title="→ CINE & SERIES HD ←",UNIVERSAL TV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/v4wZZDxT/040.png" group-title="→ CINE & SERIES HD ←",UNIVERSAL TV
 http://38.210.105.10:8000/play/a079
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/3YNKH1CB/041.png" group-title="→ CINE & SERIES HD ←",UNIVERSAL CINEMA ESTE
@@ -423,3 +423,46 @@ http://38.210.105.10:8000/play/a0br
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/9kVZD6KM/003.png" group-title="→ MUSICA HD ←",MTV
 http://38.210.105.10:8000/play/a03c
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Hf20sG99/004.png" group-title="→ MUSICA HD ←",TELEHIT
+http://177.234.218.66:8084/play/a07s
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pB2xyWBX/005.png" group-title="→ MUSICA HD ←",TELEHIT MUSICA
+http://177.234.218.66:8084/play/a071
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9kzgBd2F/001.png" group-title="→ NOTICIAS HD ←",CGTN ESPAÑOL
+http://38.210.105.10:8000/play/a0dv
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Wv4zKYFq/002.png" group-title="→ NOTICIAS HD ←",CNN
+http://38.210.105.10:8000/play/a07y
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/M5CrPZC3/003.png" group-title="→ NOTICIAS HD ←",DW
+http://177.234.218.66:8083/play/a0lw
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/NdnkC0MM/001.png" group-title="→ NOVELAS HD ←",KANAL D DRAMA
+http://38.210.105.10:8000/play/a0hl
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5xFW6Pkt/002.png" group-title="→ NOVELAS HD ←",PASIONES
+http://38.210.105.10:8000/play/a02l
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/dw8dGv85/003.png" group-title="→ NOVELAS HD ←",TLNOVELAS
+http://38.210.105.10:8000/play/a0fh
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rfMyhRKX/004.png" group-title="→ NOVELAS HD ←",TLNOVELAS
+http://38.210.105.10:8000/play/a043
