@@ -3,6 +3,9 @@
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HLMwG2vk/001.png" group-title="→ CINE & SERIES HD ←",+ MAS
 http://38.210.105.10:8000/play/a09s
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZzVD4h38/049.png" group-title="→ CINE & SERIES HD ←",A3CINE
+http://200.115.96.61:9090/play/a00p
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/7J1hh7Hs/002.png" group-title="→ CINE & SERIES HD ←",A&E
 http://38.210.105.10:8000/play/a034
 
@@ -466,3 +469,17 @@ http://38.210.105.10:8000/play/a0fh
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rfMyhRKX/004.png" group-title="→ NOVELAS HD ←",TLNOVELAS
 http://38.210.105.10:8000/play/a043
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/LhJXsPFZ/001.png" group-title="→ ECUADOR HD ←",ALLY TV
+http://45.80.197.54:8000/play/a004
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/LhJXsPFZ/001.png" group-title="→ ECUADOR HD ←",ALLY TV
+https://micanal.ovh/livestreams/142.RZYR3NWFIHKH.m3u8
