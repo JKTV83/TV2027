@@ -481,8 +481,167 @@ http://38.210.105.10:8000/play/a043
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/LhJXsPFZ/001.png" group-title="→ ECUADOR HD ←",ALLY TV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/LhJXsPFZ/001.png" group-title="→ ECUADOR ←",ALLY TV
 http://45.80.197.54:8000/play/a004
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/LhJXsPFZ/001.png" group-title="→ ECUADOR HD ←",ALLY TV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/LhJXsPFZ/001.png" group-title="→ ECUADOR ←",ALLY TV
 https://micanal.ovh/livestreams/142.RZYR3NWFIHKH.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2YPBNFbG/002.png" group-title="→ ECUADOR ←",AMERICAN TV 6
+https://183.giatvcdn.com/ssh101/ssh101/americantv006/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2YY1syBr/003.png" group-title="→ ECUADOR ←",CANAL SUR LOJA
+https://canalsur.streamseguro.com/hls/canalsur-u-1080p.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tMVLcj7g/004.png" group-title="→ ECUADOR ←",CLICK TV RADIO
+https://183.giatvcdn.com/ssh101/ssh101/clicktvradio/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/v4YXchj3/005.png" group-title="→ ECUADOR ←",ECOTEL TV
+https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nsFcGkLS/006.png" group-title="→ ECUADOR ←",ECUADOR TV
+http://167.250.133.214:8000/play/a00i
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nsFcGkLS/006.png" group-title="→ ECUADOR ←",ECUADOR TV
+https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/674ZFgKw/007.png" group-title="→ ECUADOR ←",ECUAVISA
+http://205.235.6.29:8000/play/a0yc
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/674ZFgKw/007.png" group-title="→ ECUADOR ←",ECUAVISA
+https://jireh-5-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisaqo/ecuavisaqo.smil/ecuavisaqo/livestream0/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/674ZFgKw/007.png" group-title="→ ECUADOR ←",ECUAVISA UIO
+http://167.250.133.214:8000/play/a04x
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/674ZFgKw/007.png" group-title="→ ECUADOR ←",ECUAVISA PLAY
+https://dai.google.com/linear/hls/pa/event/GyPkTVDZSXGhpOvxPK7m2g/stream/d9e265e7-bf2f-4ce5-8c00-04b1acf12dba:ATL/variant/5184c51b1ffdf844da0e8f917256da50/bandwidth/2743866.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/QvPMgy2z/008.png" group-title="→ ECUADOR ←",FRECUENCIA MUSICAL TV
+https://s2.tvdatta.com:3307/hybrid/play.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/8nTQWSTP/009.png" group-title="→ ECUADOR ←",GAMAVISION
+http://167.250.133.214:8000/play/a017
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nsCktnvJ/010.png" group-title="→ ECUADOR ←",GAVIOTA TV
+https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/8nTQWSTP/009.png" group-title="→ ECUADOR ←",GAMAVISION
+http://167.250.133.214:8000/play/a017
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y7qQdqf0/011.png" group-title="→ ECUADOR ←",HECHOS TV
+https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Jjk2yp9R/012.png" group-title="→ ECUADOR ←",IMPERIO TV EL EMPALME
+https://183.giatvcdn.com/ssh101/ssh101/imperiotvcanal6/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/fYy0FWq2/013.png" group-title="→ ECUADOR ←",INFINITA TV
+https://s2.tvdatta.com:3753/hybrid/play.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bMvmf1PN/014.png" group-title="→ ECUADOR ←",LA NUEVA RADIO TV
+https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Rk2YyF7L/015.png" group-title="→ ECUADOR ←",LATACUNGA TV
+https://stmv1.voxtvhd.com.br/latacungatv/latacungatv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/YT8Y8KRB/016.png" group-title="→ ECUADOR ←",LORETO TV
+https://loretotv.moxapps.shop/live/QFM7KYOlxWd47ybXB3Z1u2P13Py1/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XZP8bRVc/017.png" group-title="→ ECUADOR ←",MAJESTAD TV
+http://167.250.133.214:8000/play/a019
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XZP8bRVc/017.png" group-title="→ ECUADOR ←",MAJESTAD TV
+https://revo2.discovr.now/majestadtv.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4wZhBx1Z/018.png" group-title="→ ECUADOR ←",MAKRO DIGITAL
+http://167.250.133.214:8000/play/a050
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4wZhBx1Z/018.png" group-title="→ ECUADOR ←",MAKRO DIGITAL
+https://makrodigitaltv.makrodigital.com/makrodigitaltelevision/iptv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/LhHyXBHF/019.png" group-title="→ ECUADOR ←",MULTICANAL CATAMAYO
+https://stmv1.novacasthd.in/multicanalec/multicanalec/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jZqMF54C/020.png" group-title="→ ECUADOR ←",NORTVISION
+https://server.asilivehd.com/live/nortvisi.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9H74tp4y/021.png" group-title="→ ECUADOR ←",OROMAR TV+
+http://167.250.133.214:8000/play/a00s
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9H74tp4y/021.png" group-title="→ ECUADOR ←",OROMAR TV+
+https://stream.oromar.tv/hls/camriva/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9H74tp4y/021.png" group-title="→ ECUADOR ←",OROMAR TV
+http://45.188.229.33:8000/play/a0yb
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9H74tp4y/021.png" group-title="→ ECUADOR ←",OROMAR TV
+https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/GfLxbR7b/022.png" group-title="→ ECUADOR ←",PANTALLA CLASICA TV
+https://183.giatvcdn.com/ssh101/ssh101/pantallaclasics/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0jXCY9bF/023.png" group-title="→ ECUADOR ←",PJTV
+https://eu1.servers10.com:8081/8020/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Gf6dknqS/024.png" group-title="→ ECUADOR ←",PLANETA RADIO TV
+https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Gf6dknqS/024.png" group-title="→ ECUADOR ←",PLANETA RADIO TV
+https://183.giatvcdn.com/ssh101/ssh101/planeta55tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XZB5zC42/025.png" group-title="→ ECUADOR ←",PREMIER TV
+http://167.250.133.214:8000/play/a04p
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tMmgYgy7/026.png" group-title="→ ECUADOR ←",PURUWA TV
+http://167.250.133.214:8000/play/a01a
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tMmgYgy7/026.png" group-title="→ ECUADOR ←",PURUWA TV
+https://live.tvcontrolcp.com:1936/puruwatv/puruwatv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mFSQ97g6/032.png" group-title="→ ECUADOR ←",QUENTA TV
+https://stream.quenta.online/quenta/video.m3u8?hls_ctx=14t580x7
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4g2XVcc3/027.png" group-title="→ ECUADOR ←",RED TVE VENTANAS
+https://s2.tvdatta.com:3825/live/redtvelive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tTrTB8QD/028.png" group-title="→ ECUADOR ←",RTR TV LA TRONCAL
+https://tv3ecuador.site/hls/stream/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WvYrtN8/029.png" group-title="→ ECUADOR ←",RTS
+http://45.185.163.75:8000/play/a00x
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/DPd4dntp/030.png" group-title="→ ECUADOR ←",RTU
+http://167.250.133.214:8000/play/a04o
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7dSKX7WW/031.png" group-title="→ ECUADOR ←",TC
+http://167.250.133.214:8000/play/a00v
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/20XJCMs5/033.png" group-title="→ ECUADOR ←",TELEAMAZONAS
+http://38.52.200.209:8000/play/a09s
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/C3tWptKF/034.png" group-title="→ ECUADOR ←",TELEMAR
+https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/KzfKV2WV/036.png" group-title="→ ECUADOR ←",TELERAMA
+http://167.250.133.214:8000/play/a04e
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/CKVpTmbB/037.png" group-title="→ ECUADOR ←",TRONCAL LIVE
+https://troncalive.site/live/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hx1h6jnw/038.png" group-title="→ ECUADOR ←",TV COLOR CANAL 36
+https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xtM6FQ96/039.png" group-title="→ ECUADOR ←",TVC
+http://167.250.133.214:8000/play/a016
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xtM6FQ96/039.png" group-title="→ ECUADOR ←",TVC
+https://d20vw2nliscnu1.cloudfront.net/0_3/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Q7cFJYc8/040.png" group-title="→ ECUADOR ←",UNSION TV
+http://205.235.6.29:8000/play/a0yx
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JRhj1RXL/035.png" group-title="→ ECUADOR ←",UNO TV
+https://stmv3.voxtvhd.com.br/sonorama/sonorama/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/84QDNLvL/041.png" group-title="→ ECUADOR ←",ZARACAY TV
+http://167.250.133.214:8000/play/a018
