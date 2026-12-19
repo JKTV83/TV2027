@@ -619,7 +619,7 @@ http://45.185.163.75:8000/play/a00x
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DPd4dntp/030.png" group-title="→ ECUADOR ←",RTU
 http://167.250.133.214:8000/play/a04o
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/QvPMgy2z/008.png" group-title="→ ECUADOR ←",RTV FANTASMA
+#EXTINF:-1 tvg-logo="https://i.ibb.co/1Y27sF1r/044.png" group-title="→ ECUADOR ←",RTV FANTASMA
 https://cloudvideo.servers10.com:8081/8104/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/7dSKX7WW/031.png" group-title="→ ECUADOR ←",TC
