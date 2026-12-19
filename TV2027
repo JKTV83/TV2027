@@ -496,6 +496,9 @@ https://canalsur.streamseguro.com/hls/canalsur-u-1080p.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/tMVLcj7g/004.png" group-title="→ ECUADOR ←",CLICK TV RADIO
 https://183.giatvcdn.com/ssh101/ssh101/clicktvradio/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Cs9WqNwn/042.png" group-title="→ ECUADOR ←",DIGITAL TV
+https://cloudvideo.servers10.com:8081/8044/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/v4YXchj3/005.png" group-title="→ ECUADOR ←",ECOTEL TV
 https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
 
@@ -543,6 +546,9 @@ https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Rk2YyF7L/015.png" group-title="→ ECUADOR ←",LATACUNGA TV
 https://stmv1.voxtvhd.com.br/latacungatv/latacungatv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/RTzSFP66/043.png" group-title="→ ECUADOR ←",LIFE
+https://cloudvideo.servers10.com:8081/8058/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/YT8Y8KRB/016.png" group-title="→ ECUADOR ←",LORETO TV
 https://loretotv.moxapps.shop/live/QFM7KYOlxWd47ybXB3Z1u2P13Py1/index.m3u8
@@ -612,6 +618,9 @@ http://45.185.163.75:8000/play/a00x
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DPd4dntp/030.png" group-title="→ ECUADOR ←",RTU
 http://167.250.133.214:8000/play/a04o
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/QvPMgy2z/008.png" group-title="→ ECUADOR ←",RTV FANTASMA
+https://cloudvideo.servers10.com:8081/8104/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/7dSKX7WW/031.png" group-title="→ ECUADOR ←",TC
 http://167.250.133.214:8000/play/a00v
