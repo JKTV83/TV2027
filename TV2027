@@ -147,6 +147,9 @@ http://38.210.105.10:8000/play/a0hn
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bg9mpSXB/044.png" group-title="→ CINE & SERIES HD ←",USA
 http://38.210.105.10:8000/play/a0b7
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yBN4ZBw2/0215.png" group-title="→ CINE & SERIES HD ←",VOLVER ARG
+http://190.7.19.197:9000/play/a048
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Jjvp8Swh/046.png" group-title="→ CINE & SERIES HD ←",WARNER TV
 http://38.210.105.10:8000/play/a0f8
 
