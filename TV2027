@@ -191,6 +191,9 @@ http://38.210.105.10:8000/play/a0j5
 #EXTINF:-1 tvg-logo="https://i.ibb.co/p6DWGQND/018.png" group-title="→ DEPORTES HD ←",DSPORTS
 http://190.7.19.197:9000/play/a09i
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/p6DWGQND/018.png" group-title="→ DEPORTES HD ←",DSPORTS
+http://13.140.226.4:8000/play/DSPORT
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/p6DWGQND/018.png" group-title="→ DEPORTES HD ←",DSPORTS EC
 http://200.24.131.229:18080/play/a0bh
 
@@ -718,6 +721,23 @@ http://167.250.133.214:8000/play/a018
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/3mCqbj5Q/001.png" group-title="→ MEXICO ←",LAS ESTRELLAS
 http://177.234.218.66:8084/play/a07h
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mVJzQSYG/001.png" group-title="→ PERU ←",AURA TV
+http://13.140.226.4:8000/play/AURATV
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/m5YhdJY9/002.png" group-title="→ PERU ←",HOY PERU TV
+http://13.140.226.4:8000/play/HOYPERUTV
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/3mKwhYmv/003.png" group-title="→ PERU ←",MAC TV
+http://13.140.226.4:8000/play/MACTV
 
 
 
