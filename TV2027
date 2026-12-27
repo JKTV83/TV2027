@@ -27,6 +27,12 @@ http://177.234.218.66:8084/play/a07m
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DDq9JGqN/006.png" group-title="→ CINE & SERIES HD ←",CINE LATINO
 http://38.210.105.10:8000/play/a0ax
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Xr289cbK/058.png" group-title="→ CINE & SERIES HD ←",CINEMA AZTECA
+http://147.75.122.125:8000/play/a0f3
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZkPXTXm/057.png" group-title="→ CINE & SERIES HD ←",CLARO CINEMA
+http://186.3.191.218:8000/play/a0wn
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/21shHQKX/007.png" group-title="→ CINE & SERIES HD ←",CLASSIC +
 http://38.210.105.10:8000/play/a0au
 
@@ -556,6 +562,9 @@ http://177.234.218.66:8084/play/a07s
 #EXTINF:-1 tvg-logo="https://i.ibb.co/pB2xyWBX/005.png" group-title="→ MUSICA HD ←",TELEHIT MUSICA
 http://177.234.218.66:8084/play/a071
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HLgL7ct8/006.png" group-title="→ MUSICA HD ←",VIDEO ROLA
+http://147.75.122.125:8000/play/a04c
+
 
 
 
@@ -843,6 +852,9 @@ https://stmv3.voxtvhd.com.br/sonorama/sonorama/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/84QDNLvL/041.png" group-title="→ ECUADOR ←",ZARACAY TV
 http://167.250.133.214:8000/play/a018
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/84QDNLvL/041.png" group-title="→ ECUADOR ←",ZARACAY TV
+http://181.119.97.124:8000/play/zaracaytv
 
 
 
