@@ -6,6 +6,9 @@ http://38.210.105.10:8000/play/a09s
 #EXTINF:-1 tvg-logo="https://i.ibb.co/hRNpFj6F/005.png" group-title="→ CINE & SERIES HD ←",A3 SERIES
 http://38.210.105.10:8000/play/a0j6
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hRNpFj6F/005.png" group-title="→ CINE & SERIES HD ←",A3 SERIES
+http://170.82.115.10:8000/play/a07g
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ZzVD4h38/049.png" group-title="→ CINE & SERIES HD ←",A3CINE
 http://200.115.96.61:9090/play/a00p
 
@@ -13,16 +16,28 @@ http://200.115.96.61:9090/play/a00p
 http://38.210.105.10:8000/play/a034
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/7J1hh7Hs/002.png" group-title="→ CINE & SERIES HD ←",A&E
+http://170.82.115.10:8000/play/a079
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7J1hh7Hs/002.png" group-title="→ CINE & SERIES HD ←",A&E
 http://177.234.218.66:8084/play/a00l
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/jPN4SzRp/003.png" group-title="→ CINE & SERIES HD ←",AMC
 http://38.210.105.10:8000/play/a03b
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jPN4SzRp/003.png" group-title="→ CINE & SERIES HD ←",AMC
+http://170.82.115.10:8000/play/a07j
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/S4BBqgMB/059.png" group-title="→ CINE & SERIES HD ←",AMC SERIES
+http://170.82.115.10:8000/play/a033
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4RN914br/004.png" group-title="→ CINE & SERIES HD ←",AXN
 http://38.210.105.10:8000/play/a039
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4RN914br/004.png" group-title="→ CINE & SERIES HD ←",AXN
 http://177.234.218.66:8084/play/a07m
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4RN914br/004.png" group-title="→ CINE & SERIES HD ←",AXN
+http://170.82.115.10:8000/play/a09q
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DDq9JGqN/006.png" group-title="→ CINE & SERIES HD ←",CINE LATINO
 http://38.210.105.10:8000/play/a0ax
@@ -54,6 +69,9 @@ http://38.210.105.10:8000/play/a0hu
 #EXTINF:-1 tvg-logo="https://i.ibb.co/VcQLD5pf/011.png" group-title="→ CINE & SERIES HD ←",CINECANAL
 http://38.210.105.10:8000/play/a0f4
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/VcQLD5pf/011.png" group-title="→ CINE & SERIES HD ←",CINECANAL
+http://170.82.115.10:8000/play/a09l
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rKFDZmBC/012.png" group-title="→ CINE & SERIES HD ←",CINEMAX
 http://38.210.105.10:8000/play/a0c5
 
@@ -69,6 +87,9 @@ http://38.210.105.10:8000/play/CVSDCV
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Df9rFHrG/013.png" group-title="→ CINE & SERIES HD ←",DHE
 http://38.210.105.10:8000/play/a07h
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Df9rFHrG/013.png" group-title="→ CINE & SERIES HD ←",DHE
+http://170.82.115.10:8000/play/a094
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/1YjTd4mR/014.png" group-title="→ CINE & SERIES HD ←",DE PELICULA
 http://80.190.78.163:8000/play/a00h
 
@@ -77,6 +98,9 @@ http://38.210.105.10:8000/play/a0c7
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/1YjTd4mR/014.png" group-title="→ CINE & SERIES HD ←",DE PELICULA
 http://177.234.218.66:8084/play/a07p
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/1YjTd4mR/014.png" group-title="→ CINE & SERIES HD ←",DE PELICULA
+http://170.82.115.10:8000/play/a08p
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/WW15p69w/048.png" group-title="→ CINE & SERIES HD ←",ENTERTAINMENT PLAY CLASSIC
 https://video02.logicahost.com.br/classic/classic/playlist.m3u8
@@ -93,11 +117,17 @@ http://38.210.105.10:8000/play/a07s
 #EXTINF:-1 tvg-logo="https://i.ibb.co/PGbHwJhP/018.png" group-title="→ CINE & SERIES HD ←",FX
 http://38.210.105.10:8000/play/a0fe
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/PGbHwJhP/018.png" group-title="→ CINE & SERIES HD ←",FX
+http://170.82.115.10:8000/play/a09v
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/xq8NCSgm/020.png" group-title="→ CINE & SERIES HD ←",GOLDEN
 http://38.210.105.10:8000/play/a0b6
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/xq8NCSgm/020.png" group-title="→ CINE & SERIES HD ←",GOLDEN
 http://177.234.218.66:8084/play/a06x
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xq8NCSgm/020.png" group-title="→ CINE & SERIES HD ←",GOLDEN
+http://170.82.115.10:8000/play/a030
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/C57S8XXj/019.png" group-title="→ CINE & SERIES HD ←",GOLDEN EDGE
 http://38.210.105.10:8000/play/a07f
@@ -114,17 +144,29 @@ http://38.210.105.10:8000/play/a0hb
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ZRjVLF48/023.png" group-title="→ CINE & SERIES HD ←",HBO
 http://38.210.105.10:8000/play/a0eu
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZRjVLF48/023.png" group-title="→ CINE & SERIES HD ←",HBO
+http://170.82.115.10:8000/play/a07n
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/84P9FY31/027.png" group-title="→ CINE & SERIES HD ←",HBO 2
 http://38.210.105.10:8000/play/a0ha
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/RGYLrTkR/022.png" group-title="→ CINE & SERIES HD ←",HBO FAMILY
 http://38.210.105.10:8000/play/a03p
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/RGYLrTkR/022.png" group-title="→ CINE & SERIES HD ←",HBO FAMILY
+http://170.82.115.10:8000/play/a096
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/p64HV01r/024.png" group-title="→ CINE & SERIES HD ←",HBO POP
 http://38.210.105.10:8000/play/a0fp
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/p64HV01r/024.png" group-title="→ CINE & SERIES HD ←",HBO POP
+http://170.82.115.10:8000/play/a08w
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/k2wRrNyM/026.png" group-title="→ CINE & SERIES HD ←",HBO XTREME
 http://38.210.105.10:8000/play/a05t
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/k2wRrNyM/026.png" group-title="→ CINE & SERIES HD ←",HBO XTREME
+http://170.82.115.10:8000/play/a097
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/zTYst9V5/051.png" group-title="→ CINE & SERIES HD ←",LIFETIME
 http://177.234.218.66:8084/play/a081
@@ -147,6 +189,9 @@ http://38.210.105.10:8000/play/a038
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bMJ0rbPF/032.png" group-title="→ CINE & SERIES HD ←",SONY CHANNEL
 http://177.234.218.66:8084/play/a07n
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bMJ0rbPF/032.png" group-title="→ CINE & SERIES HD ←",SONY CHANNEL
+http://170.82.115.10:8000/play/a09o
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/8LKKXB1C/033.png" group-title="→ CINE & SERIES HD ←",SONY MOVIES
 http://38.210.105.10:8000/play/a0hg
 
@@ -159,11 +204,17 @@ http://38.210.105.10:8000/play/a0jw
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ccyjtPLH/047.png" group-title="→ CINE & SERIES HD ←",SPACE
 http://177.234.218.66:8084/play/a09e
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ccyjtPLH/047.png" group-title="→ CINE & SERIES HD ←",SPACE
+http://170.82.115.10:8000/play/a0dc
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/390WYRXS/034.png" group-title="→ CINE & SERIES HD ←",STAR TVE
 http://38.210.105.10:8000/play/a0hi
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/m56fnq60/031.png" group-title="→ CINE & SERIES HD ←",STAR CHANNEL
 http://38.210.105.10:8000/play/a02p
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/m56fnq60/031.png" group-title="→ CINE & SERIES HD ←",STAR CHANNEL
+http://170.82.115.10:8000/play/a09w
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ZRRChRz8/035.png" group-title="→ CINE & SERIES HD ←",STUDIO UNIVERSAL
 http://38.210.105.10:8000/play/a07i
@@ -186,17 +237,26 @@ http://38.210.105.10:8000/play/a0f3
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Zpmp9t4F/038.png" group-title="→ CINE & SERIES HD ←",TNT
 http://177.234.218.66:8084/play/a08o
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Zpmp9t4F/038.png" group-title="→ CINE & SERIES HD ←",TNT
+http://170.82.115.10:8000/play/a09k
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/9kgTqFwN/039.png" group-title="→ CINE & SERIES HD ←",TNT SERIES
 http://38.210.105.10:8000/play/a0es
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/9kgTqFwN/039.png" group-title="→ CINE & SERIES HD ←",TNT SERIES
 http://177.234.218.66:8084/play/a09c
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9kgTqFwN/039.png" group-title="→ CINE & SERIES HD ←",TNT SERIES
+http://170.82.115.10:8000/play/a07k
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/v4wZZDxT/040.png" group-title="→ CINE & SERIES HD ←",UNIVERSAL TV
 http://38.210.105.10:8000/play/a079
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/v4wZZDxT/040.png" group-title="→ CINE & SERIES HD ←",UNIVERSAL TV
 http://177.234.218.66:8084/play/a082
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/v4wZZDxT/040.png" group-title="→ CINE & SERIES HD ←",UNIVERSAL TV
+http://170.82.115.10:8000/play/a07c
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/3YNKH1CB/041.png" group-title="→ CINE & SERIES HD ←",UNIVERSAL CINEMA ESTE
 http://38.210.105.10:8000/play/a0hv
@@ -224,6 +284,9 @@ http://38.210.105.10:8000/play/a0f8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Jjvp8Swh/046.png" group-title="→ CINE & SERIES HD ←",WARNER TV
 http://177.234.218.66:8084/play/a09t
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Jjvp8Swh/046.png" group-title="→ CINE & SERIES HD ←",WARNER TV
+http://170.82.115.10:8000/play/a09p
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/b5KYrLgq/045.png" group-title="→ CINE & SERIES HD ←",WEST
 http://38.210.105.10:8000/play/a0bn
@@ -264,22 +327,40 @@ http://200.24.131.229:18080/play/a0bi
 http://38.210.105.10:8000/play/a0ju
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/fV1Gp0Yv/002.png" group-title="→ DEPORTES HD ←",ESPN
+http://170.82.115.10:8000/play/a08i
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/fV1Gp0Yv/002.png" group-title="→ DEPORTES HD ←",ESPN
 http://177.234.218.66:8083/play/a077
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/fzYjhwHW/003.png" group-title="→ DEPORTES HD ←",ESPN 2
 http://38.210.105.10:8000/play/a09g
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/fzYjhwHW/003.png" group-title="→ DEPORTES HD ←",ESPN 2
+http://170.82.115.10:8000/play/a08v
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0V9Q1Rjt/004.png" group-title="→ DEPORTES HD ←",ESPN 3
 http://38.210.105.10:8000/play/a0ex
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0V9Q1Rjt/004.png" group-title="→ DEPORTES HD ←",ESPN 3
+http://170.82.115.10:8000/play/a07r
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ZRgXLzH8/005.png" group-title="→ DEPORTES HD ←",ESPN 4
 http://38.210.105.10:8000/play/a0fd
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZRgXLzH8/005.png" group-title="→ DEPORTES HD ←",ESPN 4
+http://170.82.115.10:8000/play/a09u
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/zh1175yj/006.png" group-title="→ DEPORTES HD ←",ESPN 5
 http://38.210.105.10:8000/play/a09h
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/zh1175yj/006.png" group-title="→ DEPORTES HD ←",ESPN 5
+http://170.82.115.10:8000/play/a07f
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/xq6d9V4H/007.png" group-title="→ DEPORTES HD ←",ESPN 6
 http://38.210.105.10:8000/play/a0eg
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xq6d9V4H/007.png" group-title="→ DEPORTES HD ←",ESPN 6
+http://170.82.115.10:8000/play/a077
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Z1xmdBMG/008.png" group-title="→ DEPORTES HD ←",ESPN 7
 http://38.210.105.10:8000/play/a042
@@ -287,8 +368,14 @@ http://38.210.105.10:8000/play/a042
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Z1xmdBMG/008.png" group-title="→ DEPORTES HD ←",ESPN 7
 http://177.234.218.66:8084/play/a00h
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Z1xmdBMG/008.png" group-title="→ DEPORTES HD ←",ESPN 7
+http://170.82.115.10:8000/play/a09n
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4n7G9v8h/009.png" group-title="→ DEPORTES HD ←",ESPN PREMIUM
 http://38.210.105.10:8000/play/a0fy
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4n7G9v8h/009.png" group-title="→ DEPORTES HD ←",ESPN PREMIUM
+http://170.82.115.10:8000/play/a095
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/MDhK2mRB/010.png" group-title="→ DEPORTES HD ←",FOX CR
 http://38.210.105.10:8000/play/a0i1
@@ -514,6 +601,9 @@ http://177.234.218.66:8084/play/a08g
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/s9YLkmJ7/015.png" group-title="→ JUVENIL HD ←",ETC
 http://157.100.9.51:8000/play/a24f
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/s9YLkmJ7/015.png" group-title="→ JUVENIL HD ←",ETC
+http://170.82.115.10:8000/play/a05i
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DDMFTYyn/011.png" group-title="→ JUVENIL HD ←",FMH KIDS
 http://38.210.105.10:8000/play/a0ja
@@ -869,6 +959,9 @@ http://38.210.105.10:8000/play/a0fw
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/3mCqbj5Q/001.png" group-title="→ MEXICO ←",LAS ESTRELLAS
 http://177.234.218.66:8084/play/a07h
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/3mCqbj5Q/001.png" group-title="→ MEXICO ←",LAS ESTRELLAS
+http://170.82.115.10:8000/play/a093
 
 
 
