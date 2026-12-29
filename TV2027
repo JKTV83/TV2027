@@ -138,6 +138,9 @@ http://177.234.218.66:8084/play/a07x
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rGFCCpqB/021.png" group-title="→ CINE & SERIES HD ←",GOLDEN PREMIER
 http://38.210.105.10:8000/play/a0hs
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jkF7dnpq/060.png" group-title="→ CINE & SERIES HD ←",GOLDEN PREMIER 2
+http://186.33.57.100:8000/play/a14d
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bjS0M8B5/025.png" group-title="→ CINE & SERIES HD ←",HBO +
 http://38.210.105.10:8000/play/a0hb
 
@@ -742,6 +745,28 @@ http://177.234.218.66:8084/play/a08v
 
 
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/cXsZLg5F/001.png" group-title="→ COSTA RICA ←",360 RFTV
+https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZRXSnq0w/001.png" group-title="→ CUBA ←",CUBAVISION
+https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:9KJTMRBAm2BbnsYK.stream/playlist.m3u8
+
+
+
+
+
+
+
+
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/LhJXsPFZ/001.png" group-title="→ ECUADOR ←",ALLY TV
 http://45.80.197.54:8000/play/a004
 
@@ -1005,3 +1030,20 @@ http://13.140.226.4:8000/play/MACTV
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bjfdfKt6/001.png" group-title="→ REP.DOM. ←",A7 TV
 https://183.giatvcdn.com/ssh101/ssh101/a7tvjarabacoa/playlist.m3u8
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/fYjS9mzp/001.png" group-title="→ URUGUAY ←",CANAL 4
+http://186.33.57.100:8000/play/a2s8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Xr0h1WDx/002.png" group-title="→ URUGUAY ←",CANAL MAS
+https://canalmasuruguay.com/hls/720p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Xr0h1WDx/002.png" group-title="→ URUGUAY ←",CANAL MAS
+https://canalmasuruguay.com/hls/master-abr.m3u8
