@@ -72,6 +72,9 @@ http://38.210.105.10:8000/play/a0f4
 #EXTINF:-1 tvg-logo="https://i.ibb.co/VcQLD5pf/011.png" group-title="→ CINE & SERIES HD ←",CINECANAL
 http://170.82.115.10:8000/play/a09l
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/VcQLD5pf/011.png" group-title="→ CINE & SERIES HD ←",CINECANAL
+http://15.204.246.24:8080/CinecanalHD/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rKFDZmBC/012.png" group-title="→ CINE & SERIES HD ←",CINEMAX
 http://38.210.105.10:8000/play/a0c5
 
@@ -711,6 +714,44 @@ http://38.210.105.10:8000/play/a043
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/G45JBG1c/001.png" group-title="→ ARGENTINA ←",BLU TV 29.1
 https://videostream.shockmedia.com.ar/hls/blumedios/blumedios.m3u8
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/N24XzCRP/005.png" group-title="→ BOLIVIA ←",AMITEL TV
+https://stv2.boliviaplay.com.bo/hls/0/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/B2ZMx5cG/002.png" group-title="→ BOLIVIA ←",ASI ES TV
+https://edge.enhdtv.com/asiestv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4nR6bN3r/007.png" group-title="→ BOLIVIA ←",CEACOM TV
+https://eu1.servers10.com:8081/ceacom/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7tZPH4GK/001.png" group-title="→ BOLIVIA ←",CONECTATEL TV
+https://edge.enhdtv.com/conectatel/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/CKZ2YHFQ/008.png" group-title="→ BOLIVIA ←",F10 TV
+https://tv2.bitstreaming.net:3235/live/f10tvbolive_720p.m3u8?hls_ctx=ezdzfo4c
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qMPh6cGd/009.png" group-title="→ BOLIVIA ←",PALENQUE TV
+https://tv.bitstreaming.net:3234/live/palenquetvlive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/k23NxRSM/003.png" group-title="→ BOLIVIA ←",TL ESTRELLA
+https://edge.enhdtv.com/teleestrella/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/WvxSSYgN/006.png" group-title="→ BOLIVIA ←",TV OFF
+https://edge.enhdtv.com/tvoff/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/1YyBM0z4/010.png" group-title="→ BOLIVIA ←",UNIVALLE TV
+https://master.tucableip.com/univalletv/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y7dpVS8p/004.png" group-title="→ BOLIVIA ←",VOS TV
+https://edge.enhdtv.com/vostv/tracks-v1a1/mono.m3u8
 
 
 
