@@ -712,8 +712,98 @@ http://38.210.105.10:8000/play/a043
 
 
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9kJhWhQr/002.png" group-title="→ ARGENTINA ←",13 MAX
+https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/wrLSbp0T/003.png" group-title="→ ARGENTINA ←",AMERICA TV
+http://190.7.19.197:9000/play/a03b
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/G45JBG1c/001.png" group-title="→ ARGENTINA ←",BLU TV 29.1
 https://videostream.shockmedia.com.ar/hls/blumedios/blumedios.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9kSQ4yXY/004.png" group-title="→ ARGENTINA ←",CANAL 3 PINAMAR
+https://intelincloud01.com.ar/hls/cn3/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yBbh24JT/005.png" group-title="→ ARGENTINA ←",CANAL 4 POSADAS
+https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Pv02n2P9/006.png" group-title="→ ARGENTINA ←",CANAL 9 LITORAL
+https://stream.arcast.live/canal9litoralhd/ngrp:canal9litoralhd_all/chunklist_w701615788_b1432576.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qM7HCDRd/007.png" group-title="→ ARGENTINA ←",CANAL 10 SENILLOSA
+https://player.videohost.click/senillosatv/senillosatv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/m5D23BMk/008.png" group-title="→ ARGENTINA ←",CANAL NEXT
+https://edge.enhdtv.com/nexthd/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XZYtkyxm/009.png" group-title="→ ARGENTINA ←",CIUDAD MAGAZINE
+http://190.7.19.197:9000/play/a04l
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/QjPpz31g/010.png" group-title="→ ARGENTINA ←",CIUDAD MAGICA TV
+https://183.giatvcdn.com/ssh101/ssh101/verycoolfgr/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Fb7qWpGT/011.png" group-title="→ ARGENTINA ←",COSMOS TV
+https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bRbh68T9/012.png" group-title="→ ARGENTINA ←",EL NUEVE
+http://190.7.19.197:9000/play/a03k
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/zhg6zQ9K/013.png" group-title="→ ARGENTINA ←",EL TRECE
+http://190.7.19.197:9000/play/a05a
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/zhg6zQ9K/013.png" group-title="→ ARGENTINA ←",EL TRECE
+https://livetrx01.vodgc.net/eltrecetv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Kp2wTGNM/014.png" group-title="→ ARGENTINA ←",FACTORY CHANNEL CANAL 11
+https://videostream.shockmedia.com.ar:19360/factorylaverde/factorylaverde.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZZVz4fH/015.png" group-title="→ ARGENTINA ←",LAMIL 35 TV
+https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8?hls_ctx=81nf8g6p
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7dZrnJ0W/016.png" group-title="→ ARGENTINA ←",METRO TV CANAL 12
+https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yn6qd1mZ/017.png" group-title="→ ARGENTINA ←",MISIONES CUATRO
+https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Q7fHX1tt/018.png" group-title="→ ARGENTINA ←",MULTIVISION FEDERAL
+https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/r2C4yCNP/019.png" group-title="→ ARGENTINA ←",MULTIVISION TV DIGITAL
+https://videostream.shockmedia.com.ar:19360/multivisioncable/multivisioncable.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/s9X3kfnm/020.png" group-title="→ ARGENTINA ←",NEO TV
+https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/vx9qj6vt/021.png" group-title="→ ARGENTINA ←",NEOX TV CANAL 37
+https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/N6FVnVwd/022.png" group-title="→ ARGENTINA ←",NET TV
+https://unlimited1-buenosaires.dps.live/nettv/nettv.smil/nettv/livestream0/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/N6FVnVwd/022.png" group-title="→ ARGENTINA ←",NET TV
+https://unlimited1-us.dps.live/nettv/nettv.smil/nettv/livestream0/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/RpGrjxnT/023.png" group-title="→ ARGENTINA ←",SICARDI
+https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ycpjNMdS/024.png" group-title="→ ARGENTINA ←",TDC
+https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/d4XRpqrM/025.png" group-title="→ ARGENTINA ←",TELEJUNIN
+https://videostream.shockmedia.com.ar:19360/telejunin/telejunin.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/zTWjVwpf/026.png" group-title="→ ARGENTINA ←",TELEMAX
+https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Fb1QPHtq/027.png" group-title="→ ARGENTINA ←",TELESOL
+https://cdn1.tvlin.net/open/telesol/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Hp16hYy1/028.png" group-title="→ ARGENTINA ←",TV CINCO
+http://www.coninfo.net:1935/tvcinco/live1/chunklist_w1546509083.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/1ffJSZBc/029.png" group-title="→ ARGENTINA ←",VER TV
+https://media.cdnvid.com/public/uovlwqzikeyf.m3u8
 
 
 
